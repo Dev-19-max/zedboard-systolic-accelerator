@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 470" role="img" aria-labelledby="title desc">
+  <title id="title">ZedBoard systolic accelerator architecture</title>
+  <desc id="desc">The Cortex-A9 communicates through AXI with the systolic array and GPIO. UART connects the terminal, and board switches, buttons and LEDs connect through GPIO.</desc>
+  <defs>
+    <marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto-start-reverse"><path d="M0 0 L8 4 L0 8 Z" fill="#7186a5"/></marker>
+    <style>
+      .box{fill:#17263d;stroke:#435b79;stroke-width:1.5}.accent{fill:#123c49;stroke:#33b5b0;stroke-width:1.6}.io{fill:#26334d;stroke:#657da2;stroke-width:1.5}
+      .label{font:600 17px system-ui,sans-serif;fill:#f0f5ff}.small{font:13px system-ui,sans-serif;fill:#b1c4dd}.wire{fill:none;stroke:#7186a5;stroke-width:2;marker-end:url(#arrow)}.both{marker-start:url(#arrow)}
+    </style>
+  </defs>
+  <rect width="960" height="470" rx="18" fill="#0c1728"/>
+  <text x="28" y="36" class="label" font-size="21">ZedBoard system architecture</text>
+  <rect x="200" y="58" width="730" height="384" rx="16" fill="#101e31" stroke="#38516c" stroke-dasharray="6 5"/>
+  <text x="218" y="82" class="small">ZYNQ-7000 / ZEDBOARD</text>
+  <rect x="28" y="111" width="142" height="68" rx="10" class="io"/>
+  <text x="99" y="138" text-anchor="middle" class="label">Terminal</text><text x="99" y="159" text-anchor="middle" class="small">PuTTY</text>
+  <path d="M170 145 H244" class="wire both"/><text x="207" y="133" text-anchor="middle" class="small">UART</text>
+  <rect x="244" y="109" width="192" height="72" rx="10" class="box"/>
+  <text x="340" y="138" text-anchor="middle" class="label">Cortex-A9</text><text x="340" y="159" text-anchor="middle" class="small">Bare-metal application</text>
+  <rect x="492" y="109" width="150" height="72" rx="10" class="box"/>
+  <text x="567" y="138" text-anchor="middle" class="label">SmartConnect</text><text x="567" y="159" text-anchor="middle" class="small">AXI interconnect</text>
+  <path d="M436 145 H492" class="wire both"/>
+  <path d="M642 145 H674 V125 H700" class="wire both"/>
+  <rect x="700" y="91" width="202" height="68" rx="10" class="accent"/>
+  <text x="801" y="117" text-anchor="middle" class="label">AXI4-Lite wrapper</text><text x="801" y="139" text-anchor="middle" class="small">Control and registers</text>
+  <path d="M801 159 V183" class="wire"/>
+  <rect x="700" y="183" width="202" height="106" rx="10" class="accent"/>
+  <text x="801" y="207" text-anchor="middle" class="label">Systolic array</text>
+  <g class="small" text-anchor="middle">
+    <rect x="752" y="217" width="42" height="25" rx="5" class="box"/><text x="773" y="234">PE00</text>
+    <rect x="808" y="217" width="42" height="25" rx="5" class="box"/><text x="829" y="234">PE01</text>
+    <rect x="752" y="252" width="42" height="25" rx="5" class="box"/><text x="773" y="269">PE10</text>
+    <rect x="808" y="252" width="42" height="25" rx="5" class="box"/><text x="829" y="269">PE11</text>
+  </g>
+  <path d="M794 229 H808 M794 264 H808 M773 242 V252 M829 242 V252" class="wire"/>
+  <path d="M567 181 V315 H492" class="wire both"/>
+  <rect x="244" y="283" width="248" height="64" rx="10" class="box"/>
+  <text x="368" y="309" text-anchor="middle" class="label">AXI GPIO 0</text><text x="368" y="330" text-anchor="middle" class="small">Switches / buttons</text>
+  <rect x="28" y="278" width="142" height="72" rx="10" class="io"/>
+  <text x="99" y="307" text-anchor="middle" class="label">Board inputs</text><text x="99" y="329" text-anchor="middle" class="small">SW / buttons</text>
+  <path d="M170 314 H244" class="wire"/>
+  <path d="M567 315 V395 H492" class="wire"/>
+  <rect x="244" y="363" width="248" height="64" rx="10" class="box"/>
+  <text x="368" y="389" text-anchor="middle" class="label">AXI GPIO 1</text><text x="368" y="410" text-anchor="middle" class="small">LED output</text>
+  <path d="M244 395 H170" class="wire"/>
+  <rect x="28" y="362" width="142" height="64" rx="10" class="io"/>
+  <text x="99" y="389" text-anchor="middle" class="label">LD7–LD0</text><text x="99" y="410" text-anchor="middle" class="small">Result bits</text>
+</svg>

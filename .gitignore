@@ -1,0 +1,14 @@
+build/
+.Xil/
+.cache/
+*.jou
+*.log
+*.str
+*.wdb
+*.runs/
+*.gen/
+*.cache/
+*.sim/
+*.hw/
+*.ip_user_files/
+__pycache__/
